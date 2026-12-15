@@ -11,7 +11,7 @@ theorem dimensionOmega_eq_lowerCentralOmega (G : Type*) [Group G] :
     dimensionOmega G = lowerCentralOmega G
 ```
 
-[See the proof in `Plotkin/Theorem.lean` (line 9)](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L9)
+[See the proof in `Plotkin/Theorem.lean` (line 9)](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L9)
 
 ## Explicit bound for dimension subgroups
 
@@ -37,7 +37,7 @@ theorem dimensionSubgroup_le_lowerCentralSeries_explicit (G : Type*) [Group G]
     dimensionSubgroup ℤ G (plotkinBound c) ≤ lowerCentralSeries G c
 ```
 
-[See the proof in `Plotkin/Theorem.lean` (line 24)](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L24)
+[See the proof in `Plotkin/Theorem.lean` (line 24)](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L24)
 
 The strict inequality $p^s<c$ gives $m(2)=3$, $m(4)=13$, $m(8)=57$ and $m(16)=211$.
 
@@ -54,7 +54,7 @@ theorem plotkinBound_le_quadratic (c : ℕ) (hc : 3 ≤ c) :
     plotkinBound c ≤ 1 + 3 * (c - 1) ^ 2 / 2
 ```
 
-[See the proof in `Plotkin/Theorem.lean` (line 36)](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L36)
+[See the proof in `Plotkin/Theorem.lean` (line 36)](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L36)
 
 Consequently, for every group $G$ and every integer $c\ge 3$,
 
@@ -68,7 +68,7 @@ theorem dimensionSubgroup_le_lowerCentralSeries_quadratic (G : Type*) [Group G]
     dimensionSubgroup ℤ G (1 + 3 * (c - 1) ^ 2 / 2) ≤ lowerCentralSeries G c
 ```
 
-[See the proof in `Plotkin/Theorem.lean` (line 47)](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L47)
+[See the proof in `Plotkin/Theorem.lean` (line 47)](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L47)
 
-The index $m(c)$ [attains the quadratic bound](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L55) when $c=2^a+1$ with $a\ge 1$.
-For $c=1$ the [initial case](https://github.com/TimmPeterson/plotkin-s-conjecture/blob/main/Plotkin/Theorem.lean#L68) is $D_2(G)=\gamma_2(G)$.
+The index $m(c)$ [attains the quadratic bound](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L55) when $c=2^a+1$ with $a\ge 1$.
+For $c=1$ the [initial case](https://github.com/TimmPeterson/plotkin-conjecture/blob/main/Plotkin/Theorem.lean#L68) is $D_2(G)=\gamma_2(G)$.
