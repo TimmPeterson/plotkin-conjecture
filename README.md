@@ -2,9 +2,9 @@
 
 This repository contains a Lean 4 proof of Plotkin's conjecture for every group $G$.
 
-$$
+\[
 D_\omega(G) = \gamma_\omega(G)
-$$
+\]
 
 ```lean
 theorem dimensionOmega_eq_lowerCentralOmega (G : Type*) [Group G] :
