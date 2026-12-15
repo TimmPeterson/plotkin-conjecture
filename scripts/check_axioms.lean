@@ -22,3 +22,8 @@ run_cmd do
   logInfo m!"Checked {checked} Plotkin declarations; only standard Lean axioms occur."
 
 #print axioms Plotkin.dimensionOmega_eq_lowerCentralOmega
+#print axioms Plotkin.dimensionSubgroup_le_lowerCentralSeries_explicit
+#print axioms Plotkin.plotkinBound_le_quadratic
+#print axioms Plotkin.dimensionSubgroup_le_lowerCentralSeries_quadratic
+#print axioms Plotkin.plotkinBound_pow_two_add_one
+#print axioms Plotkin.dimensionSubgroup_two_eq_lowerCentralSeries
